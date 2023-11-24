@@ -98,7 +98,7 @@ The **main difference** between WPA2-Personal and WPA2-Enterprise is the **CREDE
 
 - Performing Wardriving using Wigile (Mobile Application) and recording the observation on various technical and sensitive details related to Wi-Fi which are available Public.
 
-![wardriving](https://github.com/NANDITHA90/IP-LAB-11/assets/85455463/9afe6b7e-e285-4597-87ca-22cc765da637)
+![wardriving2](https://github.com/NANDITHA90/IP-LAB-11/assets/85455463/f72cbfda-9eb3-4645-a90f-890a79809453)
 
    -- We are able to see the **latitude and longitude location** of the **Access Point**.
 
