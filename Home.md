@@ -1,11 +1,11 @@
-# Capture various Wi-Fi traffic as per the below instructions:
 
-## **(a)** Open Wi-Fi (No Password) - Personal
+
+# **(a)** Open Wi-Fi (No Password) - Personal
 
 ![image](https://github.com/NANDITHA90/IP-LAB-11/assets/85455463/e74feb2a-aed5-44b0-98eb-98e63b9c73cd)
 
 
-## **(b)** Wi-Fi with WPA2 – Personal (As an insider)
+# **(b)** Wi-Fi with WPA2 – Personal (As an insider)
 
 ### **Probe Request**
 ![probe request](https://github.com/NANDITHA90/IP-LAB-11/assets/85455463/6f39ca6d-4cf2-461a-9030-0b0d7d5dece6)
@@ -22,36 +22,36 @@
 ### **Association Request**
 ![association request](https://github.com/NANDITHA90/IP-LAB-11/assets/85455463/f7de288c-bca1-48fc-8bde-3d8cc5486822)
 
-**Association Response**
+### **Association Response**
 ![association response](https://github.com/NANDITHA90/IP-LAB-11/assets/85455463/47c59817-7af7-47f6-b03b-410c3b556987)
 
-**4-Way Handshake of WPA2**
+### **4-Way Handshake of WPA2**
 - Capturing the 4-way handshake of wpa2 and analyzing the various keys transmitted during the process.
 - **EAPOL Protocol**
 ![wpa2(4way hs)](https://github.com/NANDITHA90/IP-LAB-11/assets/85455463/50f1a569-146c-4500-9de9-c7b415ee22dd)
 
 
 
-## **(c)** Wi-Fi with WPA2 – Personal (As an outsider)
+# **(c)** Wi-Fi with WPA2 – Personal (As an outsider)
 
 - After capturing the traffic as an outsider, with the available information, try to identify the Wi-Fi header details.
 
-**Beacon Frame**
+### **Beacon Frame**
 ![beacon frame(out)](https://github.com/NANDITHA90/IP-LAB-11/assets/85455463/93f722fe-d18b-4587-9bdb-0e1409f28229)
 
-**Probe Request**
+### **Probe Request**
 ![probe req (outsider)](https://github.com/NANDITHA90/IP-LAB-11/assets/85455463/90ae2983-d4a8-4d66-9faf-58c85a1ac155)
 
-**Probe Response**
+### **Probe Response**
 ![probe res(out)](https://github.com/NANDITHA90/IP-LAB-11/assets/85455463/9e9c6693-8bcc-46b2-9876-f049ca3d4e66)
 
-**Acknowledgement**
+### **Acknowledgement**
 ![ack(out)](https://github.com/NANDITHA90/IP-LAB-11/assets/85455463/0baa6de5-263d-4b14-9c02-d6257ba9e9fd)
 
 
 
 
-## **(d)** Wi-Fi with WPA3 – Personal
+# **(d)** Wi-Fi with WPA3 – Personal
 
 - Analyzing the difference between key exchanges in wpa2 and wpa3.
 
@@ -60,29 +60,29 @@ Comparing with the WPA2 PCAP file, we could observe that instead of Beacon Frame
 
 
 
-## **(e)** Wi-Fi with WPA2 – Enterprise
+# **(e)** Wi-Fi with WPA2 – Enterprise
 
 - Analyzing the Wi-Fi header parameters for each of the traffic files captured.
 
-**Beacon Frame**
+### **Beacon Frame**
 ![beacon frame(en)](https://github.com/NANDITHA90/IP-LAB-11/assets/85455463/bad14ac5-8bdd-44c5-a8e5-10346cb89d0e)
 
-**Probe Response**
+### **Probe Response**
 ![probe req(en)](https://github.com/NANDITHA90/IP-LAB-11/assets/85455463/57e15b7f-058d-4943-b8a7-1744be7c97c0)
 
-**Acknowledgement**
+### **Acknowledgement**
 ![ack(en)](https://github.com/NANDITHA90/IP-LAB-11/assets/85455463/6100aca8-bed4-4a68-8e23-008d8062a4a4)
 
-**Authentication**
+### **Authentication**
 ![authentication(en)](https://github.com/NANDITHA90/IP-LAB-11/assets/85455463/a7810985-1231-4186-87be-d216aab1a86f)
 
-**Request Identity**
+### **Request Identity**
 ![request identity (en)](https://github.com/NANDITHA90/IP-LAB-11/assets/85455463/144dfbe4-99a7-469a-ac66-9d1cab512b08)
 
-**Response Identity**
+### **Response Identity**
 ![response identity(rn)](https://github.com/NANDITHA90/IP-LAB-11/assets/85455463/763e71b6-8038-4700-941a-4cd60291fd20)
 
-**4-Way Handshake of WPA3**
+### **4-Way Handshake of WPA3**
 ![4 way hs (en)](https://github.com/NANDITHA90/IP-LAB-11/assets/85455463/b6ea2d49-01c6-40b2-94a4-3ecd12094375)
 
 The **main difference** between WPA2-Personal and WPA2-Enterprise is the **CREDENTIALS** that are used.
