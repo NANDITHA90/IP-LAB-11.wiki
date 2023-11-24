@@ -100,10 +100,10 @@ The **main difference** between WPA2-Personal and WPA2-Enterprise is the **CREDE
 
 ![wardriving](https://github.com/NANDITHA90/IP-LAB-11/assets/85455463/9afe6b7e-e285-4597-87ca-22cc765da637)
 
-    - We are able to see the **latitude and longitude location** of the **Access Point**.
+   - We are able to see the **latitude and longitude location** of the **Access Point**.
 
-    - We are also able to see the **Channel** in which the Access Point is **broadcasting the beacons**.
+   - We are also able to see the **Channel** in which the Access Point is **broadcasting the beacons**.
 
-    - We are able to see the **AuthMode** and **MAC address** of the **Access Point**.
+   - We are able to see the **AuthMode** and **MAC address** of the **Access Point**.
 
-    - The KML file was imported to **Google Earth** and the location of the different access points were seen in the map.
+   - The KML file was imported to **Google Earth** and the location of the different access points were seen in the map.
