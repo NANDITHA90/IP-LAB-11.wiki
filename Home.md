@@ -7,19 +7,19 @@
 
 ## **(b)** Wi-Fi with WPA2 – Personal (As an insider)
 
-**Probe Request**
+### **Probe Request**
 ![probe request](https://github.com/NANDITHA90/IP-LAB-11/assets/85455463/6f39ca6d-4cf2-461a-9030-0b0d7d5dece6)
 
-**Probe Response**
+### **Probe Response**
 ![probe response](https://github.com/NANDITHA90/IP-LAB-11/assets/85455463/935c0c53-af93-4963-9aed-616e30d2f458)
 
-**Authentication Request**
+### **Authentication Request**
 ![authentication request](https://github.com/NANDITHA90/IP-LAB-11/assets/85455463/16cee975-d504-45f5-8b2d-4163771720ef)
 
-**Authentication Response**
+### **Authentication Response**
 ![authentication response](https://github.com/NANDITHA90/IP-LAB-11/assets/85455463/0bbae597-cda2-49f7-b7f1-e41991a6ec4a)
 
-**Association Request**
+### **Association Request**
 ![association request](https://github.com/NANDITHA90/IP-LAB-11/assets/85455463/f7de288c-bca1-48fc-8bde-3d8cc5486822)
 
 **Association Response**
